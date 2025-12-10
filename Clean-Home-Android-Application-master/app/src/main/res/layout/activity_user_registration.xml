@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    tools:context=".UserRegistrationActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Title -->
+            <TextView
+                android:id="@+id/textView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/user_registrations"
+                android:textAlignment="center"
+                android:textColor="#009688"
+                android:textSize="34sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="24dp"/>
+
+            <!-- Username Field -->
+            <EditText
+                android:id="@+id/editTextTextPersonName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:ems="10"
+                android:hint="Enter Username"
+                android:inputType="textPersonName"
+                android:textColor="#0C0C0C"
+                android:textColorHint="#757575"
+                android:textSize="18sp"
+                android:padding="12dp"
+                android:background="@drawable/edit_text_background"/>
+
+            <!-- Email Field -->
+<!--            <EditText-->
+<!--                android:id="@+id/editTextEmail"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_marginBottom="16dp"-->
+<!--                android:ems="10"-->
+<!--                android:hint="Enter Email"-->
+<!--                android:inputType="textEmailAddress"-->
+<!--                android:textColor="#0C0C0C"-->
+<!--                android:textColorHint="#757575"-->
+<!--                android:textSize="18sp"-->
+<!--                android:padding="12dp"-->
+<!--                android:background="@drawable/edit_text_background"/>-->
+
+            <EditText
+                android:id="@+id/editTextEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Email"
+                android:inputType="textEmailAddress"
+                android:textSize="18sp"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/edit_text_background"/>
+
+
+
+            <!-- Contact Number Field -->
+<!--            <EditText-->
+<!--                android:id="@+id/editTextContact"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_marginBottom="16dp"-->
+<!--                android:ems="10"-->
+<!--                android:hint="Enter Contact Number"-->
+<!--                android:inputType="phone"-->
+<!--                android:textColor="#0C0C0C"-->
+<!--                android:textColorHint="#757575"-->
+<!--                android:textSize="18sp"-->
+<!--                android:padding="12dp"-->
+<!--                android:background="@drawable/edit_text_background"/>-->
+
+
+            <EditText
+                android:id="@+id/editTextContact"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:hint="Contact Number"
+                android:inputType="phone"
+                android:textSize="18sp"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/edit_text_background"/>
+
+            <!-- Password Field -->
+            <EditText
+                android:id="@+id/editTextTextPassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:ems="10"
+                android:hint="Enter Password"
+                android:inputType="textPassword"
+                android:textColorHint="#757575"
+                android:textSize="18sp"
+                android:padding="12dp"
+                android:background="@drawable/edit_text_background"/>
+
+            <!-- Confirm Password Field -->
+            <EditText
+                android:id="@+id/editTextTextPassword2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:ems="10"
+                android:hint="Confirm Password"
+                android:inputType="textPassword"
+                android:textColorHint="#757575"
+                android:textSize="18sp"
+                android:padding="12dp"
+                android:background="@drawable/edit_text_background"/>
+
+            <!-- Security Question Section -->
+            <TextView
+                android:id="@+id/textView5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Security Question"
+                android:textColor="#000000"
+                android:textSize="18sp"
+                android:layout_marginBottom="8dp"/>
+
+            <Spinner
+                android:id="@+id/spinner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:backgroundTint="#009688"
+                android:padding="12dp"
+                android:textColor="#000000"
+                android:popupBackground="#FFFFFF"/>
+
+            <!-- Security Answer Field -->
+            <EditText
+                android:id="@+id/editTextTextPersonName2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:ems="10"
+                android:hint="Answer"
+                android:inputType="textPersonName"
+                android:textColor="#0C0C0C"
+                android:textColorHint="#757575"
+                android:textSize="18sp"
+                android:padding="12dp"
+                android:background="@drawable/edit_text_background"/>
+
+            <!-- User Type Selection -->
+            <TextView
+                android:id="@+id/textViewUserSelection"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/select_user_type"
+                android:textSize="18sp"
+                android:textColor="#000000"
+                android:layout_marginBottom="8dp"/>
+
+            <RadioGroup
+                android:id="@+id/radioGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="16dp">
+
+                <RadioButton
+                    android:id="@+id/radioButton"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Customer"
+                    android:textColor="#000000"
+                    android:onClick="checkButton"
+                    android:padding="8dp"/>
+
+                <RadioButton
+                    android:id="@+id/radioButton2"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Cleaner"
+                    android:textColor="#000000"
+                    android:onClick="checkButton"
+                    android:padding="8dp"/>
+            </RadioGroup>
+
+            <!-- Work Experience Section (Initially Hidden) -->
+
+            <LinearLayout
+                android:id="@+id/layoutExperience"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                android:orientation="vertical"
+                android:layout_marginBottom="16dp">
+
+                <EditText
+                    android:id="@+id/editTextWorkExperience"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/work_experience"
+                    android:inputType="text"
+                    android:textSize="18sp"
+                    android:layout_marginBottom="16dp"/>
+            </LinearLayout>
+
+<!--            -->
+<!--            <LinearLayout-->
+<!--                android:id="@+id/layoutExperience"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:visibility="gone"-->
+<!--                android:orientation="vertical"-->
+<!--                android:layout_marginBottom="16dp">-->
+
+<!--                <EditText-->
+<!--                    android:id="@+id/editTextWorkExperience"-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:hint="@string/work_experience"-->
+<!--                    android:inputType="text"-->
+<!--                    android:textSize="18sp"-->
+<!--                    android:layout_marginBottom="16dp"-->
+<!--                    android:visibility="gone"/>-->
+<!--            </LinearLayout>-->
+
+            <!-- Register Button -->
+            <Button
+                android:id="@+id/button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#009688"
+                android:text="Register"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp"/>
+
+            <!-- Back Button -->
+            <Button
+                android:id="@+id/button2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#009688"
+                android:text="Back"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:padding="12dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Hidden TextViews for Logic -->
+    <TextView
+        android:id="@+id/textView6"
+        android:layout_width="72dp"
+        android:layout_height="27dp"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/textView9"
+        android:layout_width="72dp"
+        android:layout_height="27dp"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

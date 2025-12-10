@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">Clean Home</string>
+    <string name="title_activity_maps">Map</string>
+    <string name="enter_your_password">Enter your password</string>
+    <string name="enter_your_username">Enter your username</string>
+    <string name="textview">TextView</string>
+    <string name="enter_username">Enter Username</string>
+    <string name="cleaner">Cleaner</string>
+    <string name="customer">Customer</string>
+    <string name="security_question">Security Question</string>
+    <string name="update">Update</string>
+    <string name="floor_type">Floor Type</string>
+    <string name="number_of_bathrooms">Number of Bathrooms</string>
+    <string name="type_your_address">Type your address</string>
+    <string name="set_the_exact_location">Set the exact location</string>
+    <string name="house_information_post">House Information Post</string>
+    <string name="posted_date">Posted Date</string>
+    <string name="user_registration">User Registration</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="enter_password">Enter Password</string>
+    <string name="answer">Answer</string>
+    <string name="register">Register</string>
+    <string name="enter_email">Enter Email</string>
+    <string name="enter_contact_number">Enter Contact Number</string>
+    <string name="enter_work_experience">Enter Work Experience</string>
+    <string name="user_registrations">User Registration</string>
+    <string name="house_information">House Information</string>
+    <string name="house_id">House Id</string>
+    <string name="floor_types">Floor Type</string>
+    <string name="address">Address</string>
+    <string name="number_of_rooms">Number of Rooms</string>
+    <string name="back">Back</string>
+    <string name="price_rs">Price (Rs)</string>
+    <string name="create_post">Create Post</string>
+    <string name="select_user_type">Select User Type:</string>
+    <string name="work_experience">Work Experience</string>
+    <string-array name="questions">
+        <item>What is your favourite color?</item>
+        <item>Who is your favourite actor?</item>
+        <item>What is your favourite country?</item>
+    </string-array>
+    <string-array name="floors">
+        <item>Laminate Flooring</item>
+        <item>Tile Flooring</item>
+        <item>Vinyl Flooring</item>
+        <item>Hardwood</item>
+    </string-array>
+</resources>
